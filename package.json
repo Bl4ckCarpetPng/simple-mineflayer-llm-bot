@@ -1,0 +1,15 @@
+{
+  "name": "simple-mf-llm-bot",
+  "version": "1.0.0",
+  "description": "Simple AI bot (it can only talk) for the block game",
+  "license": "GPLv3",
+  "author": "black_car.jpg",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "mineflayer": ">=4.33.0"
+  }
+}

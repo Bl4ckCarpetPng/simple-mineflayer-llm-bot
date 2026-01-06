@@ -1,0 +1,10 @@
+{
+    "apitoken": "YOUR-OWN-TOKEN-0123456789abcdef", // API token
+    "model": "depends-on-backend",
+    "sysprompt": "You are a useful assistant.", // Default system prompt
+    "whitelist": ["me", "you"], // Default whitelist; replace with your username
+    "temperature": "0.7", // Default LLM temperature
+    "host": "mc.example.com", // Host to connect
+    "port": "25565", // Don't touch this unless needed
+    "user": "Bot", // Username
+}
